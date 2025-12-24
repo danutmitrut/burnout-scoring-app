@@ -290,6 +290,15 @@ function displayStats(scores) {
     const avgPss = scores.filter(s => s.pss_score !== null)
         .reduce((sum, s) => sum + s.pss_score, 0) / scores.length;
 
+    const avgDassD = scores.filter(s => s.dass_scores.d !== null)
+        .reduce((sum, s) => sum + s.dass_scores.d, 0) / scores.length;
+
+    const avgDassA = scores.filter(s => s.dass_scores.a !== null)
+        .reduce((sum, s) => sum + s.dass_scores.a, 0) / scores.length;
+
+    const avgDassS = scores.filter(s => s.dass_scores.s !== null)
+        .reduce((sum, s) => sum + s.dass_scores.s, 0) / scores.length;
+
     statsEl.innerHTML = `
         <div class="stat-card">
             <div class="stat-value">${scores.length}</div>
@@ -302,6 +311,18 @@ function displayStats(scores) {
         <div class="stat-card">
             <div class="stat-value">${avgPss.toFixed(1)}</div>
             <div class="stat-label">PSS mediu</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">${avgDassD.toFixed(1)}</div>
+            <div class="stat-label">DASS Depresie</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">${avgDassA.toFixed(1)}</div>
+            <div class="stat-label">DASS Anxietate</div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-value">${avgDassS.toFixed(1)}</div>
+            <div class="stat-label">DASS Stres</div>
         </div>
     `;
 }
