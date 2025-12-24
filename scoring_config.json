@@ -1,0 +1,510 @@
+{
+  "BAT": {
+    "total_items": 33,
+    "subscales": {
+      "epz": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "dm": [
+        8,
+        9,
+        10,
+        11,
+        12
+      ],
+      "acc": [
+        13,
+        14,
+        15,
+        16,
+        17
+      ],
+      "ace": [
+        18,
+        19,
+        20,
+        21,
+        22
+      ],
+      "ss_dp": [
+        23,
+        24,
+        25,
+        26,
+        27
+      ],
+      "ss_sp": [
+        28,
+        29,
+        30,
+        31,
+        32
+      ]
+    },
+    "item_mapping": [
+      {
+        "position": 0,
+        "code": "bat_epz_01",
+        "subscale": "epz",
+        "text": "Mă simt epuizat(ă) psihic.*"
+      },
+      {
+        "position": 1,
+        "code": "bat_epz_02",
+        "subscale": "epz",
+        "text": "Tot ce fac necesită mult efort."
+      },
+      {
+        "position": 2,
+        "code": "bat_epz_03",
+        "subscale": "epz",
+        "text": "După o zi întreagă, mi se pare greu să-mi recapăt energia.*"
+      },
+      {
+        "position": 3,
+        "code": "bat_epz_04",
+        "subscale": "epz",
+        "text": " Mă simt epuizat(ă) fizic.*"
+      },
+      {
+        "position": 4,
+        "code": "bat_epz_05",
+        "subscale": "epz",
+        "text": "Când mă trezesc dimineața, îmi lipsește energia să încep o nouă zi."
+      },
+      {
+        "position": 5,
+        "code": "bat_epz_06",
+        "subscale": "epz",
+        "text": "Vreau să fiu activ(ă), dar cumva nu sunt în stare să mă descurc."
+      },
+      {
+        "position": 6,
+        "code": "bat_epz_07",
+        "subscale": "epz",
+        "text": "Când mă solicit, obosesc mai repede decât mi se întâmplă în mod obișnuit."
+      },
+      {
+        "position": 7,
+        "code": "bat_epz_08",
+        "subscale": "epz",
+        "text": "La sfârșitul zilei, mă simt stors/stoarsă și epuizat(ă) psihic."
+      },
+      {
+        "position": 8,
+        "code": "bat_dm_01",
+        "subscale": "dm",
+        "text": "Mă străduiesc să găsesc motivația necesară pentru munca mea.*"
+      },
+      {
+        "position": 9,
+        "code": "bat_dm_02",
+        "subscale": "dm",
+        "text": "La serviciu, nu mă gândesc la ce fac și merg pe pilot automat."
+      },
+      {
+        "position": 10,
+        "code": "bat_dm_03",
+        "subscale": "dm",
+        "text": "Am o aversiune puternică față de serviciul meu.*"
+      },
+      {
+        "position": 11,
+        "code": "bat_dm_04",
+        "subscale": "dm",
+        "text": "Serviciul meu mi-e indiferent."
+      },
+      {
+        "position": 12,
+        "code": "bat_dm_05",
+        "subscale": "dm",
+        "text": "Sunt cinic(ă) cu privire la ce înseamnă munca mea pentru pentru ceilalți.*"
+      },
+      {
+        "position": 13,
+        "code": "bat_acc_01",
+        "subscale": "acc",
+        "text": "Am probleme să stau concentrat(ă) pe sarcini.*"
+      },
+      {
+        "position": 14,
+        "code": "bat_acc_02",
+        "subscale": "acc",
+        "text": "Am dificultăți în a-mi păstra mintea limpede."
+      },
+      {
+        "position": 15,
+        "code": "bat_acc_03",
+        "subscale": "acc",
+        "text": "Sunt uituc(ă) și cu capul în nori."
+      },
+      {
+        "position": 16,
+        "code": "bat_acc_04",
+        "subscale": "acc",
+        "text": "Mă concentrez greu.*"
+      },
+      {
+        "position": 17,
+        "code": "bat_acc_05",
+        "subscale": "acc",
+        "text": "Fac greșeli pentru că mă gândesc la alte lucruri.*"
+      },
+      {
+        "position": 18,
+        "code": "bat_ace_01",
+        "subscale": "ace",
+        "text": " Mă simt incapabil(ă) să-mi controlez emoțiile.*"
+      },
+      {
+        "position": 19,
+        "code": "bat_ace_02",
+        "subscale": "ace",
+        "text": "Nu mă recunosc în felul în care reacționez emoțional.*"
+      },
+      {
+        "position": 20,
+        "code": "bat_ace_03",
+        "subscale": "ace",
+        "text": "Devin iritabil(ă) când lucrurile nu merg așa cum îmi doresc."
+      },
+      {
+        "position": 21,
+        "code": "bat_ace_04",
+        "subscale": "ace",
+        "text": "Devin supărat(ă) și trist(ă) fără să-mi dau seama de ce."
+      },
+      {
+        "position": 22,
+        "code": "bat_ace_05",
+        "subscale": "ace",
+        "text": "Se mai întâmplă să reacționez exagerat fără să vreau.*"
+      },
+      {
+        "position": 23,
+        "code": "bat_ss_dp_01",
+        "subscale": "ss_dp",
+        "text": " Am dificultăți în a adormi sau a rămâne adormit(ă)."
+      },
+      {
+        "position": 24,
+        "code": "bat_ss_dp_02",
+        "subscale": "ss_dp",
+        "text": "Tind să-mi fac griji."
+      },
+      {
+        "position": 25,
+        "code": "bat_ss_dp_03",
+        "subscale": "ss_dp",
+        "text": "Mă simt tensionat(ă) și stresat(ă)."
+      },
+      {
+        "position": 26,
+        "code": "bat_ss_dp_04",
+        "subscale": "ss_dp",
+        "text": "Sunt anxios/anxioasă sau am atacuri de panică."
+      },
+      {
+        "position": 27,
+        "code": "bat_ss_dp_05",
+        "subscale": "ss_dp",
+        "text": "Mă deranjează zgomotele și mulțimile."
+      },
+      {
+        "position": 28,
+        "code": "bat_ss_sp_01",
+        "subscale": "ss_sp",
+        "text": "Am palpitații sau dureri în piept."
+      },
+      {
+        "position": 29,
+        "code": "bat_ss_sp_02",
+        "subscale": "ss_sp",
+        "text": "Am probleme cu stomacul și/sau digestive."
+      },
+      {
+        "position": 30,
+        "code": "bat_ss_sp_03",
+        "subscale": "ss_sp",
+        "text": "Am dureri de cap."
+      },
+      {
+        "position": 31,
+        "code": "bat_ss_sp_04",
+        "subscale": "ss_sp",
+        "text": "Am dureri musculare, de exemplu în ceafă, umeri sau spate."
+      },
+      {
+        "position": 32,
+        "code": "bat_ss_sp_05",
+        "subscale": "ss_sp",
+        "text": "Mă îmbolnăvesc deseori."
+      }
+    ]
+  },
+  "PSS": {
+    "total_items": 14,
+    "reverse_items": [
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      12
+    ],
+    "item_mapping": [
+      {
+        "position": 0,
+        "code": "PSS_01",
+        "text": "În ultima lună, cât de des ați fost supărat(ă) din cauza a ceva ce s-a întâmplat pe neașteptate?",
+        "reverse": false
+      },
+      {
+        "position": 1,
+        "code": "PSS_02",
+        "text": "În ultima lună, cât de des ați simțit că sunteți incapabil(ă) să controlați lucrurile importante din viața dumneavoastră?",
+        "reverse": false
+      },
+      {
+        "position": 2,
+        "code": "PSS_03",
+        "text": "În ultima lună, cât de des v-ați simțit agitat și stresat? ",
+        "reverse": false
+      },
+      {
+        "position": 3,
+        "code": "PSS_04_r",
+        "text": "În ultima lună, cât de des ați făcut față cu succes problemelor și neplăcerilor de zi cu zi? (R)",
+        "reverse": true
+      },
+      {
+        "position": 4,
+        "code": "PSS_05_r",
+        "text": "În ultima lună, cât de des ați simțit că vă descurcați eficient cu schimbările importante care se petreceau în viața dumneavoastră?(R)",
+        "reverse": true
+      },
+      {
+        "position": 5,
+        "code": "PSS_06_r",
+        "text": "În ultima lună, cât de des v-ați simțit încrezător/încrezătoare în abilitatea dumneavoastră de a vă rezolva problemele personale? (R)",
+        "reverse": true
+      },
+      {
+        "position": 6,
+        "code": "PSS_07_r",
+        "text": "În ultima lună, cât de des ați simțit că lucrurile merg în favoarea dumneavoastră?(R)",
+        "reverse": true
+      },
+      {
+        "position": 7,
+        "code": "PSS_08",
+        "text": "În ultima lună, cât de des ați constatat că nu vă puteți descurca cu toate lucrurile pe care le aveați de făcut?",
+        "reverse": false
+      },
+      {
+        "position": 8,
+        "code": "PSS_09_r",
+        "text": "În ultima lună, cât de des ați fost capabil(ă) să controlați iritările din viața dumneavoastră? (R)",
+        "reverse": true
+      },
+      {
+        "position": 9,
+        "code": "PSS_10_r",
+        "text": "În ultima lună, cât de des ați simțit că aveați control asupra lucrurilor? (R)",
+        "reverse": true
+      },
+      {
+        "position": 10,
+        "code": "PSS_11",
+        "text": "În ultima lună, cât de des v-ați înfuriat din cauza lucrurilor care se întâmplau și care erau în afara controlului dumneavoastră?",
+        "reverse": false
+      },
+      {
+        "position": 11,
+        "code": "PSS_12",
+        "text": "În ultima lună, cât de des v-ați gândit la lucrurile pe care le aveți de îndeplinit?",
+        "reverse": false
+      },
+      {
+        "position": 12,
+        "code": "PSS_13_r",
+        "text": "În ultima lună, cât de des ați putut să controlați felul în care vă petreceți timpul? (R)",
+        "reverse": true
+      },
+      {
+        "position": 13,
+        "code": "PSS_14",
+        "text": "În ultima lună, cât de des ați simțit că dificultățile se adunau atât de mult încât nu le mai puteați depăși?",
+        "reverse": false
+      }
+    ]
+  },
+  "DASS": {
+    "total_items": 21,
+    "subscales": {
+      "d": [
+        0,
+        1,
+        9,
+        12,
+        14,
+        17,
+        19
+      ],
+      "a": [
+        3,
+        4,
+        7,
+        8,
+        11,
+        13,
+        20
+      ],
+      "s": [
+        2,
+        5,
+        6,
+        10,
+        15,
+        16,
+        18
+      ]
+    },
+    "item_mapping": [
+      {
+        "position": 0,
+        "code": "dass_d_01",
+        "subscale": "d",
+        "text": "În ultima săptămână mi s-a părut că nu am simțit nicio emoție plăcută"
+      },
+      {
+        "position": 1,
+        "code": "dass_d_02",
+        "subscale": "d",
+        "text": "În ultima săptămână mi s-a părut că nu am reușit nicicum să mă mobilizez"
+      },
+      {
+        "position": 2,
+        "code": "dass_s_01",
+        "subscale": "s",
+        "text": "În ultima săptămână am avut tendința de a reacționa exagerat la situații"
+      },
+      {
+        "position": 3,
+        "code": "dass_a_01",
+        "subscale": "a",
+        "text": "În ultima săptămână am avut senzația că îmi pierd echilibrul (de exemplu mi s-au înmuiat picioarele)"
+      },
+      {
+        "position": 4,
+        "code": "dass_a_02",
+        "subscale": "a",
+        "text": "În ultima săptămână m-am aflat în situații care m-au facut atât de neliniștit(ă) , încât am fost cel/cea mai ușurat(ă) când s-au terminat"
+      },
+      {
+        "position": 5,
+        "code": "dass_s_02",
+        "subscale": "s",
+        "text": "În ultima săptămână am constatat că mă supăr destul de ușor"
+      },
+      {
+        "position": 6,
+        "code": "dass_s_03",
+        "subscale": "s",
+        "text": "În ultima săptămână am simțit că am fost destul de irascibil(ă)"
+      },
+      {
+        "position": 7,
+        "code": "dass_a_03",
+        "subscale": "a",
+        "text": "În ultima săptămână am transpirat vizibil (de exemplu mâini transpirate), fără să fi fost foarte cald sau să fi făcut efort fizic."
+      },
+      {
+        "position": 8,
+        "code": "dass_a_04",
+        "subscale": "a",
+        "text": "În ultima săptămână m-am speriat fără niciun motiv serios"
+      },
+      {
+        "position": 9,
+        "code": "dass_d_03",
+        "subscale": "d",
+        "text": "În ultima săptămână am simțit că viața nu merită trăită"
+      },
+      {
+        "position": 10,
+        "code": "dass_s_04",
+        "subscale": "s",
+        "text": "În ultima săptămână mi-a fost greu să mă liniștesc"
+      },
+      {
+        "position": 11,
+        "code": "dass_a_05",
+        "subscale": "a",
+        "text": "În ultima săptămână am avut dificultăți la înghițire (senzație de nod în gât)"
+      },
+      {
+        "position": 12,
+        "code": "dass_d_04",
+        "subscale": "d",
+        "text": "În ultima săptămână m-am simtit abătut(ă) sau necăjit(ă)"
+      },
+      {
+        "position": 13,
+        "code": "dass_a_06",
+        "subscale": "a",
+        "text": "În ultima săptămână mi-a fost teamă că voi fi “terminat(ă)” de unele lucruri banale pe care le aveam de făcut, dar cu care nu eram obișnuit(ă)"
+      },
+      {
+        "position": 14,
+        "code": "dass_d_05",
+        "subscale": "d",
+        "text": "În ultima săptămână n-am fost în stare să mă entuziasmez de nimic"
+      },
+      {
+        "position": 15,
+        "code": "dass_s_05",
+        "subscale": "s",
+        "text": "În ultima săptămână mi-a fost greu să suport să fiu întrerupt(ă) din ceea ce făceam"
+      },
+      {
+        "position": 16,
+        "code": "dass_s_06",
+        "subscale": "s",
+        "text": "În ultima săptămână am fost într-o stare de tensiune nervoasă"
+      },
+      {
+        "position": 17,
+        "code": "dass_d_06",
+        "subscale": "d",
+        "text": "În ultima săptămână am simțit că nu prea am valoare"
+      },
+      {
+        "position": 18,
+        "code": "dass_s_07",
+        "subscale": "s",
+        "text": "În ultima săptămână nu am tolerat să fiu întrerupt(ă) din ceea ce făceam"
+      },
+      {
+        "position": 19,
+        "code": "dass_d_07",
+        "subscale": "d",
+        "text": "În ultima săptămână am simțit că viața nu are sens"
+      },
+      {
+        "position": 20,
+        "code": "dass_a_07",
+        "subscale": "a",
+        "text": "În ultima săptămână am simțit că tremur (de exemplu mi-au tremurat mâinile)"
+      }
+    ]
+  }
+}
