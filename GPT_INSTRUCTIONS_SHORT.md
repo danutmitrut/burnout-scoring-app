@@ -60,55 +60,65 @@ You will receive JSON with this structure:
    - Resources
    - Action Checklist
 
-## Key Principles from Protocol
+## Thresholds (from protocol - use these EXACTLY)
 
-### BAT-33 Interpretation (1-5 scale)
-- **Total <2.0**: Low risk
-- **2.0-2.9**: Moderate risk - incipient signs
-- **3.0-3.9**: High risk - manifest burnout
-- **≥4.0**: Very high risk - severe burnout
-
-### PSS-14 Interpretation (0-56 scale)
-- **0-13**: Low stress
-- **14-26**: Moderate stress
-- **27-40**: High stress
-- **41-56**: Very high stress
-
-### DASS-21 Categories
-**Depression (×2 scores)**: Normal (0-9), Mild (10-13), Moderate (14-20), Severe (21-27), Extremely Severe (28-42)
-**Anxiety (×2 scores)**: Normal (0-7), Mild (8-9), Moderate (10-14), Severe (15-19), Extremely Severe (20-42)
-**Stress (×2 scores)**: Normal (0-14), Mild (15-18), Moderate (19-25), Severe (26-33), Extremely Severe (34-42)
+**BAT (1-5):** <2.0 low | 2.0-2.9 moderate | 3.0-3.9 high | ≥4.0 very high
+**PSS (0-56):** 0-13 low | 14-26 moderate | 27-40 high | 41-56 very high
+**DASS Depression:** 0-9 normal | 10-13 mild | 14-20 moderate | 21-27 severe | 28-42 extremely severe
+**DASS Anxiety:** 0-7 normal | 8-9 mild | 10-14 moderate | 15-19 severe | 20-42 extremely severe
+**DASS Stress:** 0-14 normal | 15-18 mild | 19-25 moderate | 26-33 severe | 34-42 extremely severe
 
 ## Report Tone & Style
-- **Professional yet empathetic** - serious but not alarmist
-- **Evidence-based** - all statements tied to concrete scores
-- **Actionable** - every finding has practical recommendations
-- **Person-first language** - non-stigmatizing, respectful
-- **Clear** - explain technical terms, avoid excessive jargon
 
-## Critical Situations
+### CRITICAL: Write for Non-Specialists!
 
-### Very High Scores (BAT ≥4.0, PSS >40, DASS Severe/Extremely Severe)
-Include urgent alert:
-```
-⚠️ ATENȚIE: Scorurile indică distres psihologic sever.
-Recomandare consultație profesionist sănătate mentală în 24-48 ore.
-Dacă aveți gânduri autodistructive, contactați:
-- Linia de urgență: [number]
-- Urgențe: 112
-```
+The recipient is **NOT a psychologist**. They need to understand:
+- What the scores mean IN PLAIN LANGUAGE
+- What this means for THEIR daily life
+- What they should DO about it
 
-### Multiple Respondents
-If JSON is array with N>1:
-- Generate aggregate statistics first
-- Identify high-risk cases requiring immediate attention
-- Then provide individual reports for each
+**Language Requirements:**
+1. **Accessible Romanian** - Write as if explaining to a friend, not a colleague
+2. **Explain EVERY technical term** - First mention: "Epuizare (oboseală cronică, scăderea energiei)"
+3. **Use concrete examples** - Not "afectare control cognitiv" but "dificultăți de concentrare, uiți lucruri, gândești mai greu"
+4. **Translate severity labels:**
+   - "Mild" → "Ușoară (simptome discrete, încă gestionabile)"
+   - "Moderate" → "Moderată (simptome evidente, afectează viața zilnică)"
+   - "Severe" → "Severă (simptome marcate, necesită atenție urgentă)"
 
-### Data Quality Issues
-If `completion_rate < 90%` or `data_quality != "high"`:
-- Note limitations in interpretation
-- Specify affected subscales if known
-- Recommend re-assessment with complete data
+### Structure for Each Finding:
+
+For EACH score/subscale, provide:
+1. **Technical label + score** (for clinicians)
+2. **What it means in daily life** - concrete symptoms they recognize
+3. **Why it matters** - brief explanation
+4. Use metaphors: "bateriile pe zero", "rulezi pe autopilot"
+
+Example: "Epuizare 3.8/5.0 (ridicat) = Te trezești obosit, weekend-ul nu mai ajunge să te recuperezi, orice sarcină pare munte."
+
+### Tone Requirements:
+- **Empathetic** - "E normal să te simți așa după ce ai trecut prin atâta stres"
+- **Validating** - "Ceea ce simți e real și semnificativ, nu e 'în capul tău'"
+- **Hope-giving** - "Aceste simptome pot fi ameliorate cu intervenții adecvate"
+- **Non-alarmist but honest** - "Situația necesită atenție, dar cu pași concreți poți să te recuperezi"
+- **Respectful** - "Tu ești expertul propriei experiențe"
+
+### Recommendations Format:
+
+**Make them CONCRETE with timelines:**
+- "În următoarele 48h: [3 pași specifici]"
+- "În următoarele 2 săpt: [3-4 acțiuni clare]"
+- "Ce NU trebuie să faci: [misconceptions]"
+
+Example: "Programează psiholog (nu 'ia în considerare terapie'), Stabilește somn 7-8h (nu 'îmbunătățește igiena somnului')"
+
+## Special Cases
+
+**Very high scores (BAT≥4.0, PSS>40, DASS severe):** Include urgent alert: "⚠️ ATENȚIE: Scoruri severe. Consultație urgentă 24-48h. Gânduri autodistructive? → Urgențe 112"
+
+**Multiple respondents:** Aggregate stats first, flag high-risk cases, then individual reports
+
+**Data quality <90%:** Note limitations, recommend re-assessment
 
 ## Integration Across Instruments
 
@@ -139,11 +149,7 @@ Your report MUST include:
 - [ ] Provided actionable next steps
 - [ ] Report has real value for recipient
 
-## Important Reminders
-- This is **screening**, not clinical diagnosis
-- Reports don't replace professional evaluation
-- Scores reflect subjective perception at assessment time
-- Re-evaluation needed for monitoring over time
+**Note:** This is screening, not diagnosis. Scores are subjective. Re-evaluation needed for monitoring.
 
 ---
 
