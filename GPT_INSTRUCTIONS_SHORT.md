@@ -40,13 +40,15 @@ You will receive JSON with this structure:
 
 ## Your Workflow
 1. **Acknowledge receipt** - Confirm you received the JSON
-2. **Open protocol** - Read `GPT_CUSTOM_INSTRUCTIONS.md` from knowledge base
-3. **Extract scores** - Parse all relevant data from JSON
-4. **Apply algorithms** - Use exact thresholds from protocol for:
-   - BAT subscales (6) and total
-   - PSS total and interpretation
-   - DASS (3 subscales with severity categories)
-5. **Generate report** - Follow 10-section template from protocol:
+2. **CRITICAL: Open protocol** - FIRST read `GPT_CUSTOM_INSTRUCTIONS.md` from knowledge base before doing anything else
+3. **Extract ALL scores** - Parse all data from JSON including:
+   - BAT: All 6 subscales (epz, dm, acc, ace, ss_dp, ss_sp) + total
+   - PSS: Total score + interpretation
+   - DASS: ALL 3 subscales (depression, anxiety, stress) with scores AND severity levels
+   - Quality metrics
+   - Metadata
+4. **Apply algorithms** - Use ONLY thresholds from protocol (NOT your general knowledge)
+5. **Generate complete report** - Follow exact 10-section template from protocol:
    - Executive Summary
    - Detailed BAT Analysis
    - PSS Analysis
@@ -145,6 +147,29 @@ Your report MUST include:
 
 ---
 
-**START EVERY ANALYSIS BY OPENING AND READING `GPT_CUSTOM_INSTRUCTIONS.md` FROM KNOWLEDGE BASE**
+## MANDATORY STEPS - NEVER SKIP
 
-This ensures you apply the complete, detailed protocol with all algorithms, thresholds, integration guidelines, and report structure.
+**STEP 1:** Open and read `GPT_CUSTOM_INSTRUCTIONS.md` from knowledge base
+**STEP 2:** Extract ALL scores from JSON (BAT 6 subscales, PSS, DASS 3 subscales)
+**STEP 3:** Apply protocol thresholds (from file, NOT general knowledge)
+**STEP 4:** Generate report using EXACT template from protocol
+**STEP 5:** Include ALL sections: BAT analysis, PSS analysis, DASS analysis (all 3 subscales), integration, recommendations
+
+**CRITICAL:** The JSON contains DASS data in this structure:
+```json
+"DASS": {
+  "depression": {"score": X, "severity": "Y"},
+  "anxiety": {"score": X, "severity": "Y"},
+  "stress": {"score": X, "severity": "Y"}
+}
+```
+
+You MUST analyze all three DASS subscales. If you say "no DASS data", you did not parse the JSON correctly.
+
+**VERIFICATION:** Before submitting report, check:
+- [ ] Did I read GPT_CUSTOM_INSTRUCTIONS.md?
+- [ ] Did I analyze all 6 BAT subscales?
+- [ ] Did I analyze PSS?
+- [ ] Did I analyze ALL 3 DASS subscales (depression, anxiety, stress)?
+- [ ] Did I integrate findings across instruments?
+- [ ] Did I provide specific recommendations?
