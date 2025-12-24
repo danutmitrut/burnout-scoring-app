@@ -46,10 +46,10 @@ const PSS_SCALE = {
 };
 
 const DASS_SCALE = {
-    'deloc': 0,
-    'în mică măsură sau rareori': 1,
-    'într-o măsură considerabilă sau destul de des': 2,
-    'foarte mult sau foarte des': 3
+    'nu mi se potrivește deloc': 0,
+    'mi se potrivește doar într-o oarecare măsura, sau din când în când': 1,
+    'mi se potrivește destul de mult sau destul de des': 2,
+    'mi se potrivește foarte mult sau aproape întotdeauna': 3
 };
 
 // DASS severity categories
