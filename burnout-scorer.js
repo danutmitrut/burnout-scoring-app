@@ -99,18 +99,30 @@ function convertResponse(value, testType) {
     return null;
 }
 
-// Parse CSV
+// Parse CSV using PapaParse (handles multiline fields correctly)
 function parseCSV(text) {
-    const lines = text.split('\n').filter(line => line.trim());
-    if (lines.length < 2) throw new Error('CSV invalid: prea puține linii');
+    // Parse with PapaParse
+    const parsed = Papa.parse(text, {
+        header: false,
+        skipEmptyLines: true,
+        trim: true
+    });
 
-    // Parse header
-    const header = lines[0].split(',').map(h => h.trim().replace(/^"|"$/g, ''));
+    if (parsed.errors.length > 0) {
+        console.error('CSV parse errors:', parsed.errors);
+        throw new Error('CSV invalid: erori la parsare');
+    }
+
+    const data = parsed.data;
+    if (data.length < 2) throw new Error('CSV invalid: prea puține linii');
+
+    const header = data[0];
+    const rows = data.slice(1);
 
     // Find item columns (those with brackets)
     const itemColumns = [];
     header.forEach((col, idx) => {
-        if (col.includes('[') && col.includes(']')) {
+        if (col && col.includes('[') && col.includes(']')) {
             itemColumns.push(idx);
         }
     });
@@ -119,39 +131,7 @@ function parseCSV(text) {
         throw new Error(`CSV invalid: găsite ${itemColumns.length} items, așteptate 68`);
     }
 
-    // Parse data rows
-    const rows = [];
-    for (let i = 1; i < lines.length; i++) {
-        const values = parseCSVLine(lines[i]);
-        if (values.length > 0) {
-            rows.push(values);
-        }
-    }
-
     return { header, itemColumns, rows };
-}
-
-// Parse single CSV line (handles quoted fields)
-function parseCSVLine(line) {
-    const result = [];
-    let current = '';
-    let inQuotes = false;
-
-    for (let i = 0; i < line.length; i++) {
-        const char = line[i];
-
-        if (char === '"') {
-            inQuotes = !inQuotes;
-        } else if (char === ',' && !inQuotes) {
-            result.push(current.trim());
-            current = '';
-        } else {
-            current += char;
-        }
-    }
-
-    result.push(current.trim());
-    return result;
 }
 
 // Score single respondent
